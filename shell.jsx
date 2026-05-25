@@ -41,7 +41,7 @@ function Sidebar({ active, onNav }) {
       {/* Logo */}
       <div style={{ padding: "16px 14px 10px" }}>
         <div style={{ color: "#EBEBEB", fontSize: 14, fontWeight: 600, letterSpacing: "-0.015em" }}>
-          ConvertCore
+          CooSoul
         </div>
         <div style={{ color: "#555", fontSize: 11, marginTop: 2, fontFamily: "var(--mono)" }}>
           ws.tienda-gomez

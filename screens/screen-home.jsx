@@ -16,7 +16,7 @@ function ScreenHome({ onNav }) {
         <NotionPage>
           <PageTitle
             emoji="🏠"
-            title="Tienda Gómez — ConvertCore"
+            title="Tienda Gómez — CooSoul"
             subtitle="Workspace operativo del cliente · Mayo 2026"
           />
           <PropertiesRow items={[

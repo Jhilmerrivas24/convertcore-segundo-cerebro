@@ -76,7 +76,7 @@ function ScreenCrm({ onNav }) {
     <Surface>
       <Sidebar active="crm" onNav={onNav} />
       <div style={{ flex: 1, display: "flex", flexDirection: "column", minWidth: 0 }}>
-        <TopBar crumbs={["ConvertCore HQ", "CRM · Clientes activos"]} />
+        <TopBar crumbs={["CooSoul HQ", "CRM · Clientes activos"]} />
 
         <div style={{ flex: 1, display: "flex", overflow: "hidden" }}>
           {/* ── Main table area ── */}
@@ -85,7 +85,7 @@ function ScreenCrm({ onNav }) {
               {/* Page header */}
               <div style={{ fontSize: 36, marginBottom: 10 }}>🎯</div>
               <h1 style={{ fontSize: 26, fontWeight: 700, color: "#37352F", letterSpacing: "-0.02em", marginBottom: 4 }}>
-                CRM ConvertCore — Clientes Activos
+                CRM CooSoul — Clientes Activos
               </h1>
               <p style={{ fontSize: 14, color: "#888", marginBottom: 16 }}>
                 Vista interna de la agencia · todos los workspaces operados

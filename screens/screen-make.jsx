@@ -25,7 +25,7 @@ function ScreenMake({ onNav }) {
         <div style={{ height: 44, flexShrink: 0, background: "#2C2C2A", borderBottom: "1px solid #3A3A38", display: "flex", alignItems: "center", padding: "0 20px", gap: 10 }}>
           <span style={{ fontSize: 12, color: "#666" }}>Flujos automatización</span>
           <span style={{ color: "#444", fontSize: 12 }}>/</span>
-          <span style={{ fontSize: 12, fontWeight: 500, color: "#EBEBEB" }}>Adquisición — ConvertCore</span>
+          <span style={{ fontSize: 12, fontWeight: 500, color: "#EBEBEB" }}>Adquisición — CooSoul</span>
           <div style={{ flex: 1 }} />
           <span style={{ fontSize: 11, color: "#4CAF7D", display: "flex", alignItems: "center", gap: 5 }}>
             <span style={{ width: 6, height: 6, borderRadius: "50%", background: "#4CAF7D" }} />
@@ -39,7 +39,7 @@ function ScreenMake({ onNav }) {
         {/* ── Info bar ── */}
         <div style={{ padding: "5px 20px", background: "#252523", borderBottom: "1px solid #3A3A38" }}>
           <span style={{ fontFamily: "var(--mono)", fontSize: 10.5, color: "#555" }}>
-            Flujo: Adquisición — ConvertCore · v3.4 · Ejecuciones: 1,284 · Éxito: 98.7% · Última corrida hace 14s · Próxima: continua
+            Flujo: Adquisición — CooSoul · v3.4 · Ejecuciones: 1,284 · Éxito: 98.7% · Última corrida hace 14s · Próxima: continua
           </span>
         </div>
 
